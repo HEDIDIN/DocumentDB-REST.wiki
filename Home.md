@@ -6,7 +6,9 @@ I am a Gold member of the HL7 Organization.  I am on the development team of a n
 ## Project
 DocumentDB, with it's REST API is the perfect repository for an FHIR® server in Azure. Mapping the REST API's is fairly easy. The only drawback is the DocumentDB does not publish their REST API. So I started with the creation of a **Swagger.json** that duplicates the operations in the DocumentDB REST API. From the Swagger, code can be generated for a client application. 
 
-If I need to make changes, I can modify my Swagger and regenerate the source code
+If I need to make changes, I can modify my Swagger and regenerate the source code.
+
+![](DocumentDB-REST/Wiki/SwaggerHub.png)
 
 
 
