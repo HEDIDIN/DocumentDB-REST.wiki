@@ -1,0 +1,1 @@
+![Triggers](https://github.com/HEDIDIN/DocumentDB-REST/blob/master/Wiki/trigger.png)
