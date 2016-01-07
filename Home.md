@@ -19,7 +19,6 @@ If I need to make changes, I can modify my Swagger.json and regenerate the sourc
 
 ![](https://github.com/HEDIDIN/DocumentDB-REST/blob/master/Wiki/SwaggerHub.png)
 
-### You can see the Operations available on my Wiki
 
 
 
